@@ -32,3 +32,8 @@ Todas muy recientes y relacionadas con agentes y tutores que utilizan LLMs. Pued
 * [Artificial intelligence in intelligent tutoring systems toward sustainable education: a systematic review](https://slejournal.springeropen.com/articles/10.1186/s40561-023-00260-y)
 * [The Potential of Learning With AI-Generated Pedagogical Agents in Instructional Videos](https://dl.acm.org/doi/10.1145/3613905.3647966)
 
+## Varios
+* [Art Graesser](https://scholar.google.com/citations?hl=en&user=SA-2DGsAAAAJ&view_op=list_works&sortby=pubdate)
+* Congreso ITS (Intelligent Tutoring Systems)
+* Congreso [AIED](https://iaied.org/conferences) (Artificial Intelligence in EDucation)
+* Revista [IJAIED](https://link.springer.com/journal/40593)
